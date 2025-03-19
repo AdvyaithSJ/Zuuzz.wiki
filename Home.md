@@ -40,4 +40,47 @@ int main() {
 }
 
 
-no. 8  
+no. 8  lcm of 2 no
+
+#include <stdio.h>
+int main() {
+    int a, b, lcm;
+    printf("Enter two numbers: ");
+    scanf("%d %d", &a, &b);
+
+    lcm = (a > b) ? a : b;
+
+    while (1) {
+        if (lcm % a == 0 && lcm % b == 0) {
+            printf("LCM of %d and %d is %d\n", a, b, lcm);
+            break;
+        }
+        lcm++; 
+    }
+    return 0;
+}
+
+no 9 Find sum of odd and even digits of a number\
+
+#include <stdio.h>
+
+int main() {
+    int n, digit, sumOdd = 0, sumEven = 0;
+
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    while (n > 0) {
+        digit = n % 10;  
+        if (digit % 2 == 0)
+            sumEven += digit;  
+        else
+            sumOdd += digit;  
+        n /= 10;  
+    }
+
+    printf("Even Sum: %d\n", sumEven);
+    printf("Odd Sum: %d\n", sumOdd);
+
+    return 0;
+}
